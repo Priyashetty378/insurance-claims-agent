@@ -1,0 +1,133 @@
+[
+    {
+        "file_processed": "data/sample1.txt",
+        "processed_at": "2026-05-16 03:16:17",
+        "extractedFields": {
+            "policy_number": "POL-2024-78432",
+            "policyholder_name": "John Michael Carter",
+            "effective_dates": "2024-01-01 to 2024-12-31",
+            "incident_date": "2024-11-15",
+            "incident_time": "02:30 PM",
+            "incident_location": "45 Maple Street, Springfield, IL 62701",
+            "incident_description": "The insured vehicle was involved in a rear-end collision at a traffic signal. The third party vehicle failed to stop and collided into the rear bumper. Airbags were not deployed. Minor injuries reported by driver.",
+            "claimant": "John Michael Carter",
+            "third_party": "vehicle failed to stop and collided into the rear bumper. Airbags were not deployed. Minor injuries reported by driver.",
+            "contact_details": "Phone: (312) 555-0198, Email: jcarter@email.com",
+            "asset_type": "Automobile",
+            "asset_id": "VIN-1HGCM82633A123456",
+            "estimated_damage": 8500.0,
+            "claim_type": "Collision",
+            "attachments": "police_report.pdf, damage_photos.zip",
+            "initial_estimate": 8500.0
+        },
+        "missingFields": [],
+        "recommendedRoute": "Fast-track",
+        "reasoning": "RULE TRIGGERED: Fast-track. The estimated damage ($8,500.00) is below the fast-track threshold of $25,000. All mandatory fields are present and no fraud indicators were detected. This claim qualifies for automated fast-track processing."
+    },
+    {
+        "file_processed": "data/sample2.pdf",
+        "processed_at": "2026-05-16 03:16:17",
+        "extractedFields": {
+            "policy_number": "POL-2024-66789",
+            "policyholder_name": "Angela M. Rivera",
+            "effective_dates": "2024-04-01 to 2025-03-31",
+            "incident_date": "2024-12-05",
+            "incident_time": "11:00 AM",
+            "incident_location": "78 Sunset Drive, Miami, FL 33101",
+            "incident_description": "The insured home was burglarized. The incident appears staged based on",
+            "claimant": "Angela M. Rivera",
+            "third_party": null,
+            "contact_details": "Phone: (305) 555-0789, Email: arivera@email.com",
+            "asset_type": "Residential Property",
+            "asset_id": "PROP-FL-2024-00789",
+            "estimated_damage": 32000.0,
+            "claim_type": "Theft",
+            "attachments": "police_report.pdf, inventory_list.pdf",
+            "initial_estimate": 32000.0
+        },
+        "missingFields": [],
+        "recommendedRoute": "Investigation Flag",
+        "reasoning": "RULE TRIGGERED: Investigation Flag. The incident description contains suspicious keyword(s): 'staged'. This claim has been flagged for review by the fraud investigation team."
+    },
+    {
+        "file_processed": "data/sample2.txt",
+        "processed_at": "2026-05-16 03:16:17",
+        "extractedFields": {
+            "policy_number": "POL-2024-99201",
+            "policyholder_name": "Maria Elena Gonzalez",
+            "effective_dates": "2024-03-01 to 2025-02-28",
+            "incident_date": "2024-12-02",
+            "incident_time": "09:15 AM",
+            "incident_location": "890 River Road, Austin, TX 78701",
+            "incident_description": "A fire broke out in the kitchen due to an electrical fault. The damage appears to be inconsistent with normal wear and the fire spread rapidly to the living room. The claimant had recently increased their coverage amount.",
+            "claimant": "had recently increased their coverage amount.",
+            "third_party": null,
+            "contact_details": "Phone: (512) 555-0342",
+            "asset_type": "Residential Property",
+            "asset_id": "PROP-TX-2024-00321",
+            "estimated_damage": 45000.0,
+            "claim_type": "Property Damage",
+            "attachments": "fire_report.pdf",
+            "initial_estimate": 45000.0
+        },
+        "missingFields": [],
+        "recommendedRoute": "Investigation Flag",
+        "reasoning": "RULE TRIGGERED: Investigation Flag. The incident description contains suspicious keyword(s): 'inconsistent'. This claim has been flagged for review by the fraud investigation team."
+    },
+    {
+        "file_processed": "data/sample3.txt",
+        "processed_at": "2026-05-16 03:16:17",
+        "extractedFields": {
+            "policy_number": "POL-2024-55678",
+            "policyholder_name": "Robert A. Williams",
+            "effective_dates": "2024-06-01 to 2025-05-31",
+            "incident_date": "2024-11-28",
+            "incident_time": "07:45 PM",
+            "incident_location": "120 Commerce Blvd, Denver, CO 80202",
+            "incident_description": "Claimant slipped and fell on a wet floor at the workplace. No warning signs were present. The claimant sustained injuries to the lower back and right knee requiring medical attention.",
+            "claimant": "slipped and fell on a wet floor at the workplace. No warning signs were present. The claimant sustained injuries to the lower back and right knee requiring medical attention.",
+            "third_party": "Pinnacle Corp (Employer)",
+            "contact_details": "Phone: (720) 555-0456, Email: rwilliams@email.com",
+            "asset_type": "Personal Liability",
+            "asset_id": null,
+            "estimated_damage": 18000.0,
+            "claim_type": "Injury",
+            "attachments": "medical_report.pdf, incident_photos.jpg",
+            "initial_estimate": 18000.0
+        },
+        "missingFields": [
+            "asset_id"
+        ],
+        "recommendedRoute": "Manual Review",
+        "reasoning": "RULE TRIGGERED: Manual Review. The following mandatory fields are missing or empty: [asset_id]. A human agent must collect the missing information before the claim can be processed."
+    },
+    {
+        "file_processed": "data/sample4.txt",
+        "processed_at": "2026-05-16 03:16:17",
+        "extractedFields": {
+            "policy_number": "POL-2024-33100",
+            "policyholder_name": "David Kim",
+            "effective_dates": "2024-02-01 to 2025-01-31",
+            "incident_date": "2024-12-10",
+            "incident_time": "Incident Location: Unknown",
+            "incident_location": null,
+            "incident_description": "Vehicle was damaged in a parking lot. Details are unclear.",
+            "claimant": "David Kim",
+            "third_party": null,
+            "contact_details": "ASSET DETAILS",
+            "asset_type": "Automobile",
+            "asset_id": "VIN-2T1BURHE0JC021985",
+            "estimated_damage": null,
+            "claim_type": "Collision",
+            "attachments": "Initial Estimate:",
+            "initial_estimate": null
+        },
+        "missingFields": [
+            "incident_location",
+            "estimated_damage",
+            "initial_estimate"
+        ],
+        "recommendedRoute": "Manual Review",
+        "reasoning": "RULE TRIGGERED: Manual Review. The following mandatory fields are missing or empty: [incident_location, estimated_damage, initial_estimate]. A human agent must collect the missing information before the claim can be processed."
+    }
+]
